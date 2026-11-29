@@ -1,6 +1,6 @@
-﻿<p align="center"><img src="assets/italick-logo.jpg" width="600" alt="Italick"></p>
+<p align="center"><img src="assets/italick-logo.jpg" width="600" alt="Italick"></p>
 
-<h1 align="center">Italick вЂ” a Windows desktop companion</h1>
+<h1 align="center">Italick — a Windows desktop companion</h1>
 
 <p align="center">
   <b>A 3D character who lives on your desktop.</b><br>
@@ -15,13 +15,13 @@
 </p>
 
 <p align="center">
-  <b>English</b> | <a href="README.ru.md">Р СѓСЃСЃРєРёР№</a>
+  <b>English</b> | <a href="README.ru.md">Русский</a>
 </p>
 
 A 3D character who lives on your Windows desktop: he walks along the taskbar, climbs the tops of your open windows by
-ladder and rope, parachutes down, perches on window edges, sits at his desk and types вЂ” and every so often a rubber
+ladder and rope, parachutes down, perches on window edges, sits at his desk and types — and every so often a rubber
 statue of Anthropic pops up and he deals with it (in a ninja suit with nunchaku, or as a karate man in a kimono).
-He also has his own bed now: leave him alone for five minutes and he goes to sleep in it вЂ” and a little **FOOD**
+He also has his own bed now: leave him alone for five minutes and he goes to sleep in it — and a little **FOOD**
 helicopter occasionally drops him a burger and a drink.
 
 He plants a flag at the left edge of the screen:
@@ -30,7 +30,7 @@ He plants a flag at the left edge of the screen:
 >
 > *Italick, Russian programmer*
 
-**No chat, no voice control, no microphone** вЂ” Italick is a show-off, not an assistant. Windows 10/11 (x64) for now.
+**No chat, no voice control, no microphone** — Italick is a show-off, not an assistant. Windows 10/11 (x64) for now.
 Version 1.6.
 
 ## Download and run (no installation)
@@ -40,9 +40,9 @@ Version 1.6.
 3. Double-click **`Italick-1.6.exe`**.
 
 - No Node.js, no installer, no extra files: the exe is self-contained.
-- **First launch** takes a few seconds вЂ” it unpacks itself once to `%LOCALAPPDATA%\Italick`. Later launches are immediate.
-- The app lives in the **system tray**. Right-click its icon в†’ **Call police**, **Order food**, **Sound** or **Quit**.
-- **SmartScreen**: the exe is unsigned, so Windows may warn the first time вЂ” *More info* в†’ *Run anyway*.
+- **First launch** takes a few seconds — it unpacks itself once to `%LOCALAPPDATA%\Italick`. Later launches are immediate.
+- The app lives in the **system tray**. Right-click its icon → **Call police**, **Order food**, **Sound** or **Quit**.
+- **SmartScreen**: the exe is unsigned, so Windows may warn the first time — *More info* → *Run anyway*.
 - Only **one** Italick can run at a time; launching it again brings the running one to the front.
 
 ## What he does
@@ -53,15 +53,15 @@ Version 1.6.
   rests on window edges.
 - **Works at his desk**: chair, laptop and typing.
 - **Statue battles**: a coral rubber Anthropic statue ("ANTHROPIC" on its pedestal) appears on a random window or on the
-  taskbar. Italick hurries over вЂ” climbing a ladder if it is up on a window вЂ” and either turns into a ninja with nunchaku
+  taskbar. Italick hurries over — climbing a ladder if it is up on a window — and either turns into a ninja with nunchaku
   or into a karate man in a white kimono, then beats the statue until it bursts into dust. Punches, kicks and fights have
   synthesized sounds. Statues obey the same gravity as he does: knock one off a window and it falls; hit the taskbar and it
   shatters.
-- **Police visits**: every 3вЂ“8 minutes, two policemen slowly walk in from the right side of the screen. They stop to talk
+- **Police visits**: every 3–8 minutes, two policemen slowly walk in from the right side of the screen. They stop to talk
   it over between themselves on the way, then come up to Italick, who turns to face them; he shows them his Russian
   passport and they read it. At the flag only one of them points, with one arm, while the other stands with his hands
   behind his back; then they discuss it at random length, have a good laugh and walk away to the left.
-- **Food delivery**: every 4вЂ“9 minutes a little **FOOD** helicopter flies in and drops a parachuted crate with a burger and
+- **Food delivery**: every 4–9 minutes a little **FOOD** helicopter flies in and drops a parachuted crate with a burger and
   a drink. Italick opens it, takes three bites, drinks, then a bin appears and he throws the wrapper away. A three-beep
   chime marks the end. The tray menu also has **Order food** for an instant delivery.
 - **Tray menu**: **Call police** brings the two policemen over right away (if he is working at his desk he stands up
@@ -101,7 +101,7 @@ Project memory (architecture, conventions, release checklist): **[MEMORY.md](MEM
 
 | File | What |
 |---|---|
-| `italick-main.js` | App entry: tray (including the sound switcher), overlay window, flag show, roam в†’ desk в†’ battle cycle |
+| `italick-main.js` | App entry: tray (including the sound switcher), overlay window, flag show, roam → desk → battle cycle |
 | `src/app.js` | Scene, behaviour loop, door/flag scenes, drag / throw / fall, working pose |
 | `src/geek.js` | The character: jointed model, textures, poses, ninja and karate outfits |
 | `src/roam.js` | Roaming, ladder/rope climbing, parachuting, statue battles (ninja + karate choreography) |
@@ -120,17 +120,17 @@ Project memory (architecture, conventions, release checklist): **[MEMORY.md](MEM
 
 Italick installs nothing into Windows: no registry entries, no services, no startup items, no admin rights needed.
 
-1. Right-click the tray icon в†’ **Quit**.
+1. Right-click the tray icon → **Quit**.
 2. Delete `Italick-1.6.exe` (or the whole unzipped folder).
-3. Delete the files it left behind вЂ” press **Win+R**, paste each path, press Enter, and delete the folder:
-   - `%LOCALAPPDATA%\Italick` вЂ” the unpacked app (the biggest one, ~300 MB)
-   - `%APPDATA%\Italick` вЂ” Electron/Chromium cache and preferences
-   - `%LOCALAPPDATA%\Italic` and `%APPDATA%\Italic` вЂ” the same, left by older builds (spelled "Italic")
-   - `%APPDATA%\italic` вЂ” the same, left by even older builds
+3. Delete the files it left behind — press **Win+R**, paste each path, press Enter, and delete the folder:
+   - `%LOCALAPPDATA%\Italick` — the unpacked app (the biggest one, ~300 MB)
+   - `%APPDATA%\Italick` — Electron/Chromium cache and preferences
+   - `%LOCALAPPDATA%\Italic` and `%APPDATA%\Italic` — the same, left by older builds (spelled "Italic")
+   - `%APPDATA%\italic` — the same, left by even older builds
 
 That is the complete uninstall. To use it again later, just download the zip and run the exe.
 
-If the tray icon is gone but the process still runs: open **Task Manager в†’ Details**, end `Italick.exe`, then delete the
+If the tray icon is gone but the process still runs: open **Task Manager → Details**, end `Italick.exe`, then delete the
 folders above.
 
 ---
