@@ -4,16 +4,11 @@
       <stop offset="0" stop-color="#180b12"/>
       <stop offset="1" stop-color="#2b0f19"/>
     </linearGradient>
-    <path id="flagShape" d="M72 48 C104 36 132 62 162 50 C188 40 196 48 198 52 L198 118 C170 130 140 104 108 116 C92 122 80 118 72 116 Z"/>
-    <clipPath id="flagClip"><use href="#flagShape"/></clipPath>
   </defs>
   <rect width="256" height="256" rx="56" fill="url(#bg)"/>
   <rect x="62" y="40" width="10" height="176" rx="5" fill="#cbd5e1"/>
-  <use href="#flagShape" fill="#ffffff"/>
-  <g clip-path="url(#flagClip)">
-    <rect x="60" y="34" width="150" height="30" fill="#ffffff"/>
-    <rect x="60" y="64" width="150" height="28" fill="#0039a6"/>
-    <rect x="60" y="92" width="150" height="34" fill="#d52b1e"/>
-  </g>
+  <path d="M72 48 C104 36 132 62 162 50 C188 40 196 48 198 52 L198 74 C170 86 140 60 108 72 C92 78 80 74 72 72 Z" fill="#ffffff"/>
+  <path d="M72 72 C80 74 92 78 108 72 C140 60 170 86 198 74 L198 96 C170 108 140 82 108 94 C92 100 80 96 72 94 Z" fill="#0039a6"/>
+  <path d="M72 94 C80 96 92 100 108 94 C140 82 170 108 198 96 L198 118 C170 130 140 104 108 116 C92 122 80 118 72 116 Z" fill="#d52b1e"/>
   <circle cx="67" cy="38" r="9" fill="#facc15"/>
 </svg>
