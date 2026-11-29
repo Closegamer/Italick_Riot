@@ -1,4 +1,4 @@
-﻿<p align="center"><img src="assets/face.svg" width="150" alt="Italick"></p>
+﻿<p align="center"><img src="assets/italick.svg" width="150" alt="Italick"></p>
 
 <h1 align="center">Italick вЂ” РєРѕРјРїР°РЅСЊРѕРЅ РґР»СЏ СЂР°Р±РѕС‡РµРіРѕ СЃС‚РѕР»Р° Windows</h1>
 
