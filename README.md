@@ -1,4 +1,22 @@
-# Italick — a Windows desktop companion
+<p align="center"><img src="assets/logo.svg" width="150" alt="Italick"></p>
+
+<h1 align="center">Italick — a Windows desktop companion</h1>
+
+<p align="center">
+  <b>A 3D character who lives on your desktop.</b><br>
+  He walks the taskbar, climbs windows, battles Anthropic statues, gets police visits, orders food, and sleeps in his own bed.
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/platform-Windows%2010%20%7C%2011-0ea5e9?style=flat-square" alt="Windows 10 and 11">
+  <img src="https://img.shields.io/badge/build-Electron-47848f?style=flat-square" alt="Electron">
+  <img src="https://img.shields.io/badge/version-1.6-ef4444?style=flat-square" alt="Version 1.6">
+  <img src="https://img.shields.io/badge/install-none-22c55e?style=flat-square" alt="No installation">
+</p>
+
+<p align="center">
+  <b>English</b> | <a href="README.ru.md">Русский</a>
+</p>
 
 A 3D character who lives on your Windows desktop: he walks along the taskbar, climbs the tops of your open windows by
 ladder and rope, parachutes down, perches on window edges, sits at his desk and types — and every so often a rubber
