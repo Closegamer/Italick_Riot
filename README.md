@@ -1,4 +1,4 @@
-﻿<p align="center"><img src="assets/italick.svg" width="150" alt="Italick"></p>
+﻿<p align="center"><img src="assets/italick-logo.jpg" width="600" alt="Italick"></p>
 
 <h1 align="center">Italick вЂ” a Windows desktop companion</h1>
 
